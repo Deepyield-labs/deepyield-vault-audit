@@ -1,0 +1,3 @@
+81d1a76736bb6a4fa738fc0145ba150fbc502565d1fe30b60b48dc082d0dc2aa  flat/DeepYieldController.reaudit.flat.sol
+f70fb0838fa1fe807b0801ce3266c2e762059cbcbe64550303c8e7b923a90b9a  flat/DeepYieldMain.reaudit.flat.sol
+6228e92bac7626ebccbbfc94f593fe221b00063acf71584a11aeccb31d6b1d58  flat/DeepYieldShare.reaudit.flat.sol
