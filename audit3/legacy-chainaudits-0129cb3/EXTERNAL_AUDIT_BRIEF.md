@@ -21,7 +21,7 @@ review scope. The same flats are downloadable as GitHub Release assets.
 
 Candidate: source `0129cb3afa932788e79ad675ec807964a9ea726f`, frozen
 source package `bfd54118c6acb904efeff78116ec20599c7c0d74`, public flat package
-`c38afe7e890c3ced0e85f07ecbc1b0c5d407bba9`, BNB Smart Chain (chain ID
+`50868180a83660f46fe803661b965a11e32a2077`, BNB Smart Chain (chain ID
 56), pre-deployment and not deployed.
 
 SHA-256:

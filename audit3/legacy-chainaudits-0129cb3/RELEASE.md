@@ -11,12 +11,15 @@ version identifier.
 - Release tag: `v2.1.1`
 - Production source fix: `0129cb3afa932788e79ad675ec807964a9ea726f`
 - Frozen source package: `bfd54118c6acb904efeff78116ec20599c7c0d74`
-- Public flat package: `c38afe7e890c3ced0e85f07ecbc1b0c5d407bba9`
+- Public v2.1.1 flat package: `50868180a83660f46fe803661b965a11e32a2077`
 - BSC fork-test successor: `fc45f8edf6eca40383a530c01860648704c0cd04`
 - Original audited baseline: `66dc6d80972f91dc4f2078fbbe804e22e42d0ad5`
 
 The fork-test successor changes only test and evidence files. The three
-production flats are byte-identical to public flat package `c38afe7`.
+production flats are byte-identical to source package `bfd5411`.
+
+The earlier untagged `audit2/legacy-chainaudits-0129cb3` publication is
+superseded. Auditors must use only `v2.1.1/audit3/legacy-chainaudits-0129cb3`.
 
 ## Audit scope
 
