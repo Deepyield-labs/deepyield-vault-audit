@@ -1,15 +1,23 @@
-# Audit 3 — Legacy DeepYield Complete Remediation Re-Audit
+# Audit 3 — Legacy DeepYield v2.1.1 Complete Remediation Re-Audit
 
 Date: 2026-08-31
+
+Canonical release: `v2.1.1`
+
+Release page:
+https://github.com/Deepyield-labs/deepyield-vault-audit/releases/tag/v2.1.1
 
 Pinned files:
 
 - DeepYieldMain:
-  https://github.com/Deepyield-labs/deepyield-vault-audit/blob/c38afe7e890c3ced0e85f07ecbc1b0c5d407bba9/audit2/legacy-chainaudits-0129cb3/flat/DeepYieldMain.reaudit.flat.sol
+  https://github.com/Deepyield-labs/deepyield-vault-audit/blob/v2.1.1/audit3/legacy-chainaudits-0129cb3/flat/DeepYieldMain.reaudit.flat.sol
 - DeepYieldController:
-  https://github.com/Deepyield-labs/deepyield-vault-audit/blob/c38afe7e890c3ced0e85f07ecbc1b0c5d407bba9/audit2/legacy-chainaudits-0129cb3/flat/DeepYieldController.reaudit.flat.sol
+  https://github.com/Deepyield-labs/deepyield-vault-audit/blob/v2.1.1/audit3/legacy-chainaudits-0129cb3/flat/DeepYieldController.reaudit.flat.sol
 - DeepYieldShare:
-  https://github.com/Deepyield-labs/deepyield-vault-audit/blob/c38afe7e890c3ced0e85f07ecbc1b0c5d407bba9/audit2/legacy-chainaudits-0129cb3/flat/DeepYieldShare.reaudit.flat.sol
+  https://github.com/Deepyield-labs/deepyield-vault-audit/blob/v2.1.1/audit3/legacy-chainaudits-0129cb3/flat/DeepYieldShare.reaudit.flat.sol
+
+The release-tag URLs above and the SHA-256 values below jointly identify the
+review scope. The same flats are downloadable as GitHub Release assets.
 
 Candidate: source `0129cb3afa932788e79ad675ec807964a9ea726f`, frozen
 source package `bfd54118c6acb904efeff78116ec20599c7c0d74`, public flat package
@@ -23,7 +31,7 @@ SHA-256:
 - DeepYieldShare: `6228e92bac7626ebccbbfc94f593fe221b00063acf71584a11aeccb31d6b1d58`
 
 Pinned BSC fork evidence (5 PASS / 0 FAIL / 0 SKIP at block `119140600`):
-https://github.com/Deepyield-labs/deepyield-vault-audit/blob/0ee44d5adaf194b529822a4a0107d2eaaab40c37/audit2/legacy-chainaudits-0129cb3/BSC_FORK_EVIDENCE.md
+https://github.com/Deepyield-labs/deepyield-vault-audit/blob/v2.1.1/audit3/legacy-chainaudits-0129cb3/BSC_FORK_EVIDENCE.md
 
 Audit ONLY these three exact pinned flat files as one separated custody,
 execution and administration design. Do not substitute the old ChainAudits
