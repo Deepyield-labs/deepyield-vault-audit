@@ -20,6 +20,9 @@ SHA-256:
 - DeepYieldController: `81d1a76736bb6a4fa738fc0145ba150fbc502565d1fe30b60b48dc082d0dc2aa`
 - DeepYieldShare: `6228e92bac7626ebccbbfc94f593fe221b00063acf71584a11aeccb31d6b1d58`
 
+Pinned BSC fork evidence (5 PASS / 0 FAIL / 0 SKIP at block `119140600`):
+https://github.com/Deepyield-labs/deepyield-vault-audit/blob/0ee44d5adaf194b529822a4a0107d2eaaab40c37/audit2/legacy-chainaudits-0129cb3/BSC_FORK_EVIDENCE.md
+
 Audit ONLY these three exact pinned flat files as one separated custody,
 execution and administration design. Do not substitute the old ChainAudits
 upload, Vault B V2, another branch, or another paid task's contracts.
